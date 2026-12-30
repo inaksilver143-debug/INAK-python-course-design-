@@ -60,3 +60,4 @@ This project demonstrates how Python programming can be used creatively to produ
 **Made with Python 🐍 and Creativity ❤️**
 
 </div>
+<img width="604" height="325" alt="image" src="https://github.com/user-attachments/assets/61d0ab12-7c51-4cfc-bb63-31d4089d6f1e" />
